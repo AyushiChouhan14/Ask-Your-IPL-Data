@@ -1,0 +1,15 @@
+# Runtime dependencies for Streamlit Community Cloud.
+# Keep this list aligned with [project.dependencies] in pyproject.toml.
+duckdb>=1.1
+sqlglot>=25
+pandas>=2.2
+pyarrow>=16
+scipy>=1.13
+statsmodels>=0.14
+plotly>=5.22
+streamlit>=1.39
+litellm>=1.50
+pydantic>=2.9
+pydantic-settings>=2.5
+pyyaml>=6.0
+python-dotenv>=1.0

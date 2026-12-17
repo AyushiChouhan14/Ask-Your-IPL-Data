@@ -1,0 +1,16 @@
+You are helping build "ask-your-data-ipl", a text-to-SQL analytics app over IPL cricket data.
+
+Stack: Python 3.11, DuckDB, sqlglot, pandas, Plotly, Streamlit, Pydantic, pytest, LiteLLM (providers: Groq, Gemini, Ollama).
+
+Rules:
+- Use type hints and docstrings on all public functions.
+- Keep all prompts in src/ask_your_data/llm/prompts.py, never inline.
+- LLM calls go only through src/ask_your_data/llm/client.py.
+- NEVER execute LLM-generated SQL without passing validator.py first.
+- DuckDB connections must be read-only. Only SELECT/WITH statements are allowed.
+- LLM must return JSON validated by a Pydantic model.
+- Read secrets from environment variables via config.py; never hardcode keys.
+- Write pytest tests for every new module. Mock the LLM in tests.
+- Keep functions small and single-purpose. Use ruff formatting.
+- Log every query: question, SQL, success, latency, provider.
+- Do not add dependencies that need a paid service.
